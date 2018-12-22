@@ -13,3 +13,14 @@ Mechanically, every body with mass and within a field and/or with velocity conta
 # Minimal example
 
 Take a look at ```/examples/minimal.m```
+
+On shell:
+
+```
+>> minimal
+>> sys.eqdyns
+
+ans =
+ 
+b*xp + m*xpp == F
+```
