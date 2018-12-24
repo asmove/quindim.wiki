@@ -8,7 +8,7 @@ A robot is a software and/or hardware application which executes certain task. I
 
 # Mathematics formalims
 
-Mechanically, every body with mass and within a field and/or with velocity contains, by definition, energy. Namely, these are potential and kinetic energy. For field, one understand gravitational, electrical or magnetic field. Since there was not defined dissipative energies, these systems is so-called conservatives. Dissipation arises in multiple ways. In mechanical systems, the most commons are by coulomb or viscuous friction.
+Mechanically, every body with mass and within a field and/or with velocity contains, by definition, energy. Namely, these are potential and kinetic energy. For field, one understand gravitational, electrical or magnetic field. Since there was not defined dissipative energies, these systems are so-called conservatives. Dissipation arises in multiple ways. In mechanical systems, the most commons are by coulomb or viscuous friction.
 
 # Minimal example
 
