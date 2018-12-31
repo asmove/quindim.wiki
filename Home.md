@@ -12,11 +12,10 @@ Mechanically, every body with mass and within a field and/or with velocity conta
 
 # Minimal example
 
-Take a look at ```/examples/minimal.m```
-
-On shell:
+Take a look at ```/examples/minimal.m```. On shell:
 
 ```
+>> cd [pwd, '/examples/minimal.m']
 >> minimal
 >> sys.eqdyns
 
