@@ -18,8 +18,8 @@ sys.qp = [xp1; xp2];
 sys.qpp = [xpp1; xpp2];
 
 % External excitations
-sys.Fq = [0; F];
-sys.u = F;
+sys.Fq = [0; u];
+sys.u = u;
 
 % Sensors
 sys.y = [x1; x2];
