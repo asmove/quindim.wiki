@@ -35,7 +35,7 @@ pendulum = build_body(m, I, sym(0), Ts, L, thp, thpp, ...
 
 ### Connected to a previous body
 
-![two_masses](https://i.imgur.com/I8jGHsJ.png)
+![two_masses](https://i.imgur.com/v6N63CW.png)
 
 ```
 % Body 1
