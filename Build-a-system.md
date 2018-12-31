@@ -39,7 +39,7 @@ pendulum = build_body(m, I, sym(0), Ts, L, thp, thpp, ...
 
 ```
 % Body 1
-syms m1 b1 Lg1 real;
+syms m1 b1 real;
 syms x1 xp1 x1pp real;
 
 I1 = sym(zeros(3, 3));
@@ -53,7 +53,7 @@ L1 = [0; 0; 0];
 
 % Body 2
 syms x2 x2p x2pp real;
-syms m2 b2 Lg2 real;
+syms m2 b2 real;
 
 % CG position relative to body coordinate system
 L2 = [0; 0; 0];
