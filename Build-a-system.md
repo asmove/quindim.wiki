@@ -13,6 +13,7 @@ syms th thp thpp real;
 
 % Body inertia
 I = sym(zeros(3, 3));
+I(2, 2) = m*Lg^2;
 I(3, 3) = m*Lg^2;
 
 % Position relative to body coordinate system
