@@ -4,7 +4,7 @@ I will be your guide through this world of robots and fun. Don't panic. Mathemat
 
 # What is a robot?
 
-A robot is a software and/or hardware application which executes certain task. In mechanical sense, it has multiple physical bodies constituted by certain mass m, which is distributed through the respective body. They may or may not be propelled by actuators systems, which may be electrical, pneumatic or hydraulic. **Though possible, this library do not suit for this purpose.**
+A robot is a software and/or hardware application which executes certain task. In mechanical sense, it has multiple physical bodies constituted by certain mass m, which is distributed through the respective body. They may or may not be propelled by actuators systems, which may be electrical, pneumatic or hydraulic. **Though possible, this library does not contemplate such models.**
 
 # Mathematics formalims
 
