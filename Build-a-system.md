@@ -64,12 +64,12 @@ is_friction_linear2 = true;
 
 % Bodies inertia
 previous1 = struct('');
-body1 = build_body(m1, I1, b1, Ts, L1, x1p, x1pp, ...
+body1 = build_body(m1, I1, b1, T1s, L1, x1p, x1pp, ...
                       is_friction_linear, previous);
 
 % Body 2
 previous2 = body1;
 
-body2 = build_body(m2, I2, b2, T1s, L1, x2p, x2pp, ...
+body2 = build_body(m2, I2, b2, T2s, L1, x2p, x2pp, ...
                       is_friction_linear2, previous2);
 ```
