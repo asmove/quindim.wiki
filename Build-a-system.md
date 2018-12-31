@@ -1,6 +1,6 @@
 # How to build a system
 
- Consider for instance the system described [here](https://github.com/brunolnetto/Robotics4fun/wiki/Build-a-body#connected-to-a-previous-body). Then, the equivalent system, the code to achieve the kinematic and dynamic equations is below.
+ Consider for instance the system described [here](https://github.com/brunolnetto/Robotics4fun/wiki/Build-a-body#connected-to-a-previous-body). Then, for the equivalent system, the code to achieve the kinematic and dynamic equations is below.
 
 ```
 sym g;
