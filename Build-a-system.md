@@ -19,7 +19,7 @@ I(3, 3) = m*Lg^2;
 L = [0; 0; Lg];
 
 % Bodies transformations
-Ts = {T3d(pi/2, [0; 0; 1], [0; 0; 0]),
+Ts = {T3d(-pi/2, [0; 0; 1], [0; 0; 0]),
       T3d(th, [0; 0; 1], [0; 0; 0])};
 
 % In this example is useless - The joint does no have friction
