@@ -1,0 +1,33 @@
+# How to build a system
+
+ Consider for instance the system described [here](https://github.com/brunolnetto/Robotics4fun/wiki/Build-a-body#connected-to-a-previous-body). Then, the equivalent system, the code to achieve the kinematic and dynamic equations is below.
+
+```
+sym g;
+sym F;
+
+sys.bodies = {body1, body2};
+
+% Gravity utilities
+sys.gravity = [0; 0; -g];
+sys.g = g;
+
+% Generalized coordinates
+sys.q = [x1; x2];
+sys.qp = [xp1; xp2];
+sys.qpp = [xpp1; xpp2];
+
+% External excitations
+sys.Fq = [0; F];
+sys.u = F;
+
+% Sensors
+sys.y = [x1; x2];
+
+% State space representation
+sys.states = [x1; x1p; x2; x2p];
+
+% Kinematic and dynamic model
+sys = kinematic_model(sys);
+sys = dynamic_model(sys);
+```
