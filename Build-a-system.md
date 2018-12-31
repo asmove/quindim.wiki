@@ -25,7 +25,7 @@ sys.u = F;
 sys.y = [x1; x2];
 
 % State space representation
-sys.states = [x1; x1p; x2; x2p];
+sys.states = [x1; x2; x1p; x2p];
 
 % Kinematic and dynamic model
 sys = kinematic_model(sys);
