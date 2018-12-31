@@ -1,8 +1,6 @@
-# How to
+# How to build a body
 
-## Build a body
-
-### Connected to an inertial body
+## Connected to an inertial body
 
 ![Pendulum](https://i.stack.imgur.com/r3NMV.png)
 
@@ -33,8 +31,7 @@ pendulum = build_body(m, I, sym(0), Ts, L, thp, thpp, ...
                       is_friction_linear, previous);
 ```
 
-
-### Connected to a previous body
+## Connected to a previous body
 
 ![two_masses](https://i.imgur.com/v6N63CW.png)
 
@@ -74,3 +71,7 @@ previous2 = body1;
 body2 = build_body(m2, I2, b2, T2s, L1, x2p, x2pp, ...
                       is_friction_linear2, previous2);
 ```
+
+
+
+
