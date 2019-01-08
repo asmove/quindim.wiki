@@ -27,7 +27,7 @@ is_friction_linear = true;
 % Previous body - Inertial, in this case
 previous = struct('');
 
-pendulum = build_body(m, I, sym(0), Ts, L, thp, thpp, ...
+pendulum = build_body(m, I, sym(0), Ts, L, th, thp, thpp, ...
                       is_friction_linear, previous);
 ```
 
