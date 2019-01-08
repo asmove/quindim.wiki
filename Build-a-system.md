@@ -3,8 +3,8 @@
  Consider for instance the system described [here](https://github.com/brunolnetto/Robotics4fun/wiki/Build-a-body#connected-to-a-previous-body). Then, for the equivalent system, the code to achieve the kinematic and dynamic equations is below.
 
 ```
-sym g;
-sym F;
+syms g;
+syms u;
 
 sys.bodies = {body1, body2};
 
@@ -14,8 +14,8 @@ sys.g = g;
 
 % Generalized coordinates
 sys.q = [x1; x2];
-sys.qp = [xp1; xp2];
-sys.qpp = [xpp1; xpp2];
+sys.qp = [x1p; x2p];
+sys.qpp = [x1pp; x2pp];
 
 % External excitations
 sys.Fq = [0; u];
