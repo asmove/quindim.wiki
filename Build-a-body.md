@@ -36,6 +36,13 @@ pendulum = build_body(m, I, sym(0), Ts, L, th, thp, thpp, ...
 ![two_masses](https://i.imgur.com/v6N63CW.png)
 
 ```
+% Author: Senzu
+% Date: 08/01/19
+
+clear all
+close all
+clc
+
 % Body 1
 syms m1 b1 real;
 syms x1 x1p x1pp real;
@@ -63,13 +70,13 @@ is_friction_linear2 = true;
 % Bodies inertia
 previous1 = struct('');
 body1 = build_body(m1, I1, b1, T1s, L1, x1, x1p, x1pp, ...
-                      is_friction_linear1, previous1);
+                      is_friction_linear1, previous1, []);
 
 % Body 2
 previous2 = body1;
 
 body2 = build_body(m2, I2, b2, T2s, L1, x2, x2p, x2pp, ...
-                      is_friction_linear2, previous2);
+                      is_friction_linear2, previous2, []);
 ```
 
 
