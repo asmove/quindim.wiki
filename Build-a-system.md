@@ -6,7 +6,7 @@
 syms g;
 syms u;
 
-sys.bodies = {body1, body2};
+sys.bodies = [body1, body2];
 
 % Gravity utilities
 sys.gravity = [0; 0; -g];
@@ -17,6 +17,10 @@ sys.q = [x1; x2];
 sys.qp = [x1p; x2p];
 sys.qpp = [x1pp; x2pp];
 
+% Quasi-velocities
+sys.p = [x1p; x2p];
+sys.pp = [x1pp; x2pp];
+
 % External excitations
 sys.Fq = [0; u];
 sys.u = u;
@@ -26,6 +30,9 @@ sys.y = [x1; x2];
 
 % State space representation
 sys.states = [x1; x2; x1p; x2p];
+
+% Constraint condition
+sys.is_constrained = false;
 
 % Kinematic and dynamic model
 sys = kinematic_model(sys);
