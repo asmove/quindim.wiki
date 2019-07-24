@@ -3,8 +3,12 @@
  Consider for instance the system described [here](https://github.com/brunolnetto/Robotics4fun/wiki/Build-a-body#connected-to-a-previous-body). Then, for the equivalent system, the code to achieve the kinematic and dynamic equations is below.
 
 ```
-syms g;
-syms u;
+syms g u;
+
+sys.syms = [m1, b1, k1, m2, b2, k2, g];
+
+% Paramater symbolics of the system
+sys.model_params = [1, 0, 1, 1, 0, 1, 9.8];
 
 sys.bodies = [body1, body2];
 
