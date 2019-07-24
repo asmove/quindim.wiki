@@ -20,12 +20,13 @@ sol = validate_model(sys, t, x0, 0);
 x = sol.x;
 y = sol.y.';
 
-titles = {'$x_1$', '$\dot x_1$', '$x_2$', '$\dot x_2$'};
-xlabels = {'$t$ [s]', '$t$ [s]', '$t$ [s]', '$t$ [s]'};
-ylabels = {'$x_1$ $[m]$', '$\dot x_1$ $[m/s]$', '$x_2$ $[m]$', '$\dot x_2$ $[m/s]$'};
+plot_config.titles = {'$x_1$', '$\dot x_1$', '$x_2$', '$\dot x_2$'};
+plot_config.xlabels = {'$t$ [s]', '$t$ [s]', '$t$ [s]', '$t$ [s]'};
+plot_config.ylabels = {'$x_1$ $[m]$', '$\dot x_1$ $[m/s]$', '$x_2$ $[m]$', '$\dot x_2$ $[m/s]$'};
+plot_config.grid_size = [2, 2];
 
 % States and energies plot
-hfigs_states = plot_states(x, y, titles, xlabels, ylabels);
+hfigs_states = plot_states(x, y, plot_config);
 hfig_energies = plot_energies(sys, x, y);
 
 ```
