@@ -12,12 +12,11 @@ Mechanically, every body with mass and within a field and/or with velocity conta
 
 # Minimal example
 
-Take a look at ```/examples/minimal.m```. On shell:
+Take a look at ```/examples/1_mass/code/minimal.m```. On shell:
 
 ```
->> cd [pwd, '/examples/minimal.m']
 >> minimal
->> sys.eqdyns
+>> sys.dyn.eqdyns
 
 ans =
  
@@ -26,4 +25,4 @@ b*xp + m*xpp == F
 
 # References
 
-As promised, the references are [here](https://github.com/brunolnetto/Robotics4fun/blob/master/README.md). Take a look at your local library, bookstore or wherever you afford your books. 
+The references are [here](https://github.com/brunolnetto/Robotics4fun/blob/master/README.md). Take a look at your local library, bookstore or wherever you afford your books. 
