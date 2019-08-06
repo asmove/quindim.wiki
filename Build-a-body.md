@@ -42,6 +42,8 @@ pendulum = build_body(m, I, Ts, L, damper, [], ...
 
 ## Connected to a previous body
 
+(The image lacks the spring)
+
 ![two_masses](https://i.imgur.com/v6N63CW.png)
 
 ```
