@@ -26,7 +26,7 @@ plot_config.ylabels = {'$x_1$ $[m]$', '$\dot x_1$ $[m/s]$', '$x_2$ $[m]$', '$\do
 plot_config.grid_size = [2, 2];
 
 % States and energies plot
-hfigs_states = plot_states(x, y, plot_config);
+hfigs_states = my_plotx, y, plot_config);
 hfig_energies = plot_energies(sys, x, y);
 
 ```
