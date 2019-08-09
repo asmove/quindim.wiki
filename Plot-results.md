@@ -6,7 +6,7 @@ m_num = sys.model_params(1);
 b_num = sys.model_params(2);
 T = m_num/b_num;
 
-% Initia conditions [m; m/s]
+% Initial conditions [m; m/s]
 x0 = [0; 1; 0; 1];
 
 % Time [s]
