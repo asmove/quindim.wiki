@@ -1,4 +1,4 @@
-The toolbox allows to plot the states and mechanical energy automatically. The user must provide the output ```dynamical_model``` function (a metadata with system description), initial conditions to the function ```validate_model``` provide the time development of the states of free body description according to initial conditions. Finally, the ```plot_states``` and ```plot_energies``` display the states and energ of the system over time. One expects either the energy decay in the presence of damping or keep reasonably constant except for virtual numerical damping.
+The toolbox allows to plot the states and mechanical energy automatically. The user must provide the output ```dynamical_model``` function (a metadata with system description), initial conditions to the function ```validate_model``` provide the time development of the states of free body description according to initial conditions. Finally, the ```plot_states``` and ```plot_energies``` display the states and energy of the system over time. One expects either the energy decay in the presence of damping or keep reasonably constant except for virtual numerical damping.
 
 ```
 % Decay time
@@ -26,7 +26,7 @@ plot_config.ylabels = {'$x_1$ $[m]$', '$\dot x_1$ $[m/s]$', '$x_2$ $[m]$', '$\do
 plot_config.grid_size = [2, 2];
 
 % States and energies plot
-hfigs_states = my_plotx, y, plot_config);
+hfigs_states = my_plot(x, y, plot_config);
 hfig_energies = plot_energies(sys, x, y);
 
 ```
