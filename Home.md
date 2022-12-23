@@ -25,4 +25,4 @@ b*xp + m*xpp == F
 
 # References
 
-The references are [here](https://github.com/brunolnetto/Robotics4fun/blob/master/README.md). Take a look at your local library, bookstore or wherever you afford your books. 
+The references are [here](https://github.com/asmove/quindim#reference). Take a look at your local library, bookstore, or wherever you afford your books. 
